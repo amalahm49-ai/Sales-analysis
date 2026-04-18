@@ -15,3 +15,7 @@ Sales Data Analysis Project
 - Cleaning data
 - Trend analysis
 - Extracting insights
+
+## Dataset
+You can download the dataset from:
+https://www.kaggle.com/datasets/ulrikthygepedersen/online-retail-dataset?resource=download
